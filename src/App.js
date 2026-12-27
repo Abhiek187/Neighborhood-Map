@@ -21,10 +21,8 @@ const App = () => {
     JSON.parse(JSON.stringify(markerData))
   );
   const { isLoaded, loadError } = useJsApiLoader({
-    // Inject loading=async for now until @react-google-maps/api v2.19.4+ is released
-    // https://github.com/JustFly1984/react-google-maps-api/issues/3334
-    googleMapsApiKey: "AIzaSyAgW5OHRMNIfawf6DfY_UpnK1MqtJyN87E&loading=async",
-    // Also waiting until Advanced Markers are supported
+    googleMapsApiKey: "AIzaSyAgW5OHRMNIfawf6DfY_UpnK1MqtJyN87E",
+    // Waiting until Advanced Markers are supported
     // https://github.com/JustFly1984/react-google-maps-api/issues/3250
     libraries,
   });
